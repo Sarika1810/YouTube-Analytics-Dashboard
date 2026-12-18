@@ -89,7 +89,7 @@ The dataset includes:
 
 ## 📈 Dashboard Preview
 
-![YouTube Analytics Dashboard](img/youtube_dashboard.png)
+![YouTube Analytics Dashboard](youtube_dashboard.png)
 
 ## 📌 Key Performance Indicators (KPIs)
 
