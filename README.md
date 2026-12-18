@@ -52,8 +52,8 @@ YouTube-Analytics-Dashboard/
 │   ├── data_analysis.sql
 │   └── sql_analysis_queries.sql
 │
-├── Images/
-│   ├── calendar.webp
+├── img/
+│   ├──  other images
 │   └── youtube_dashboard.png
 │
 └── README.md
@@ -89,7 +89,7 @@ The dataset includes:
 
 ## 📈 Dashboard Preview
 
-![YouTube Analytics Dashboard](Images/youtube_dashboard.png)
+![YouTube Analytics Dashboard](img/youtube_dashboard.png)
 
 ## 📌 Key Performance Indicators (KPIs)
 
